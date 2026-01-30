@@ -1,0 +1,41 @@
+.roadmap-container {
+  padding: 2rem;
+  font-family: 'Space Grotesk', sans-serif;
+  min-height: 100vh;
+  background-color: transparent;
+}
+
+.roadmap-topic-card {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.roadmap-topic-card:hover {
+  transform: translateX(10px);
+}
+
+.roadmap-level-section {
+  position: relative;
+}
+
+/* Timeline vertical line */
+.roadmap-level-section::before {
+  content: '';
+  position: absolute;
+  left: 1.1rem;
+  top: 3rem;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(to bottom, #d8b4fe, #818cf8);
+  border-radius: 2px;
+  opacity: 0.3;
+}
+
+.dark .roadmap-level-section::before {
+  background: linear-gradient(to bottom, #7e22ce, #3730a3);
+}
+
+@media (max-width: 768px) {
+  .roadmap-container {
+    padding: 1rem;
+  }
+}

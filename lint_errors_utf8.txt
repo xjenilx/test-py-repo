@@ -1,0 +1,56 @@
+﻿
+> letsdodsa@0.0.0 lint
+> eslint .
+
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\AlgorithmVisualizer\AlgorithmSelector.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\AlgorithmVisualizer\AlgorithmVisualizer.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\AlgorithmVisualizer\LanguageSelector.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\AlgorithmVisualizer\Navigator.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\AlgorithmVisualizer\VisualizationViewer.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\Chatbot\Chatbot.jsx
+  30:5  error  'analyzeProblem' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\ContactPage.jsx
+  8:24  error  'setView' is defined but never used  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\Home.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\Login.jsx
+  9:18  error  'setIsLoggedIn' is defined but never used   no-unused-vars
+  9:33  error  'switchToSignup' is defined but never used  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\Panel.jsx
+  27:16  error  'e' is defined but never used  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\ProfileCard.jsx
+  2:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\ProgressTracker.jsx
+  1:10  error  'motion' is defined but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\Signup.jsx
+  9:19  error  'setIsLoggedIn' is defined but never used  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\components\ThemeContext.jsx
+  5:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\hooks\useDSAHelper.js
+  233:38  error  'problem' is defined but never used  no-unused-vars
+
+C:\Users\LENOVO\OneDrive\Desktop\LetsDoDsaTogether-main\src\main.jsx
+  10:7  error  'updateSW' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+
+Ô£û 17 problems (17 errors, 0 warnings)
+

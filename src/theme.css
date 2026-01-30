@@ -1,0 +1,37 @@
+/* Standardized Theme System */
+:root {
+  --background-main: #ffffff;
+  --background-secondary: #f9fafb;
+  --text-main: #111827;
+}
+
+[data-theme="dark"] {
+  --background-main: #121214;
+  --background-secondary: #18181b;
+  --text-main: #f9fafb;
+}
+
+body,
+html,
+#root {
+  background: var(--background-main) !important;
+  color: var(--text-main) !important;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.bg-main {
+  background: var(--background-main) !important;
+}
+
+.bg-secondary {
+  background: var(--background-secondary) !important;
+}
+
+.text-main {
+  color: var(--text-main) !important;
+}
+
+/* Glass effect utilities */
+.navbar-glass {
+  @apply backdrop-blur-lg bg-white/70 dark:bg-gray-900/70 border-b border-gray-100 dark:border-gray-800;
+}
